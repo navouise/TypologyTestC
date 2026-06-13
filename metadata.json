@@ -1,0 +1,6 @@
+{
+  "name": "Tes Kepribadian Mendalam",
+  "description": "Aplikasi analisis kepribadian psikometrik terlengkap dan mendalam: mengukur MBTI (fungsi kognitif), Enneagram & Wing, Instinctual Stacking, Tritype, Big Five, Temperamen, Socionics, Attitudinal Psyche, dan Moral Alignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
